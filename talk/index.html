@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>怎么跟朋友讲清 SellerPilot 能赚钱</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --ink:#141b26; --dim:#5d6879; --line:#e3e7ee; --paper:#f7f8fa;
+  --gold:#b8862f; --gold-bg:#fbf5e8; --green:#0f9d76; --green-bg:#e9f7f2;
+  --red:#c0392b; --card:#fff;
+  --serif:"Noto Serif CJK SC","Songti SC",serif;
+  --sans:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif;
+  --mono:"SF Mono",ui-monospace,Consolas,monospace;
+}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.7;-webkit-font-smoothing:antialiased}
+.page{max-width:920px;margin:0 auto;padding:0 22px 80px}
+
+/* 顶部 */
+header{padding:46px 0 30px;border-bottom:3px solid var(--ink)}
+.kick{font-family:var(--mono);font-size:12px;letter-spacing:2px;color:var(--gold);text-transform:uppercase;margin-bottom:14px}
+h1{font-family:var(--serif);font-size:38px;line-height:1.3;font-weight:700;letter-spacing:.5px}
+h1 em{font-style:normal;color:var(--gold);border-bottom:3px solid var(--gold);padding-bottom:2px}
+.sub{font-size:15px;color:var(--dim);margin-top:14px;max-width:640px}
+
+/* 一句话核心 */
+.core{background:var(--ink);color:#fff;border-radius:14px;padding:30px 34px;margin:32px 0}
+.core .lbl{font-family:var(--mono);font-size:11px;letter-spacing:2px;color:#e0b866;margin-bottom:14px}
+.core .big{font-family:var(--serif);font-size:25px;line-height:1.6;font-weight:600}
+.core .big b{color:#e8c37a}
+
+/* 通用 section */
+section{margin:46px 0}
+.sec-h{display:flex;align-items:baseline;gap:14px;margin-bottom:22px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.sec-no{font-family:var(--mono);font-size:13px;color:var(--gold);font-weight:700}
+.sec-t{font-family:var(--serif);font-size:24px;font-weight:700}
+.sec-en{font-family:var(--mono);font-size:11px;color:var(--dim);letter-spacing:1px;margin-left:auto}
+
+/* 三问 */
+.q3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px 22px;border-top:4px solid var(--gold)}
+.qcard .qn{font-family:var(--mono);font-size:12px;color:var(--gold);margin-bottom:10px}
+.qcard .qh{font-family:var(--serif);font-size:19px;font-weight:700;margin-bottom:14px}
+.qcard .qa{font-size:13.5px;color:var(--dim)}
+.qcard .qa b{color:var(--ink)}
+
+/* 质疑对照 */
+.doubt{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-bottom:12px}
+.doubt .row{display:grid;grid-template-columns:1fr 40px 1.4fr;align-items:center}
+.doubt .wrong{padding:18px 22px;font-size:14px;color:var(--red);font-weight:600;background:#fdf5f4}
+.doubt .arrow{text-align:center;color:var(--gold);font-size:20px;font-weight:700}
+.doubt .right{padding:18px 22px;font-size:13.5px;color:var(--ink);background:var(--green-bg)}
+.doubt .right b{color:var(--green)}
+.doubt .tag{font-family:var(--mono);font-size:10px;color:var(--dim);display:block;margin-bottom:5px;font-weight:400}
+
+/* 三层收入 */
+.money{display:grid;grid-template-columns:repeat(3,1fr);gap:0;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.layer{padding:26px 24px;border-right:1px solid var(--line)}
+.layer:last-child{border-right:none}
+.layer .ln{font-family:var(--mono);font-size:11px;color:var(--gold);letter-spacing:1px}
+.layer .lh{font-family:var(--serif);font-size:19px;font-weight:700;margin:10px 0 6px}
+.layer .price{font-family:var(--mono);font-size:26px;font-weight:700;color:var(--ink);margin:12px 0 2px}
+.layer .price small{font-size:12px;color:var(--dim);font-weight:400}
+.layer .ld{font-size:12.5px;color:var(--dim);margin-top:10px}
+.layer.hot{background:var(--gold-bg)}
+
+/* 算账 */
+.math{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:28px 32px}
+.mathline{display:flex;justify-content:space-between;align-items:center;padding:13px 0;border-bottom:1px dashed var(--line);font-size:14px}
+.mathline:last-child{border-bottom:none}
+.mathline .mval{font-family:var(--mono);font-weight:700;font-size:16px}
+.mathline.total{background:var(--ink);color:#fff;margin:14px -32px -28px;padding:20px 32px;border-radius:0 0 12px 12px;font-family:var(--serif);font-size:18px;font-weight:700}
+.mathline.total .mval{color:#e8c37a;font-size:24px}
+.mathline .note{font-size:11px;color:var(--dim);font-family:var(--mono)}
+
+/* 证据 */
+.evid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.e{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;gap:16px;align-items:flex-start}
+.e .num{font-family:var(--mono);font-size:28px;font-weight:700;color:var(--green);line-height:1}
+.e .et{font-size:13.5px;font-weight:600;margin-bottom:4px}
+.e .ed{font-size:12px;color:var(--dim)}
+
+/* 话术 */
+.talk{background:linear-gradient(145deg,#1a2433,#0f1620);color:#fff;border-radius:14px;padding:34px 36px}
+.talk .lbl{font-family:var(--mono);font-size:11px;letter-spacing:2px;color:#e0b866;margin-bottom:18px}
+.talk p{font-family:var(--serif);font-size:18px;line-height:1.9;margin-bottom:16px}
+.talk p .hl{color:#e8c37a;font-weight:700}
+.talk .say{display:block;font-family:var(--sans);font-size:11px;color:#7d8ba0;letter-spacing:1px;margin-bottom:4px}
+
+/* 收尾 */
+.close-box{border-left:4px solid var(--gold);background:var(--paper);padding:18px 22px;margin-top:46px;font-family:var(--serif);font-size:17px;line-height:1.8;color:var(--ink)}
+.foot{text-align:center;color:var(--dim);font-size:11px;margin-top:40px;font-family:var(--mono)}
+
+@media(max-width:760px){
+  h1{font-size:29px}.q3,.money{grid-template-columns:1fr}.layer{border-right:none;border-bottom:1px solid var(--line)}
+  .doubt .row{grid-template-columns:1fr}.doubt .arrow{transform:rotate(90deg);padding:6px}.evid{grid-template-columns:1fr}
+  .mathline.total{margin:14px -20px -28px;padding:18px 20px}.math{padding:24px 20px}
+}
+@media print{body{background:#fff}.page{max-width:none}.talk,.core{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<div class="page">
+
+<header>
+  <div class="kick">SellerPilot.ai · 谈钱不虚</div>
+  <h1>朋友说"赚不到钱"，<br>你不是去辩，是<em>换个算法</em>给他看。</h1>
+  <p class="sub">他觉得虚，是因为你在讲 AI、讲愿景——那是成本语言。换成生意语言：谁掏钱、凭什么、一年进多少。这三句答上，钱就看得见了。</p>
+</header>
+
+<div class="core">
+  <div class="lbl">开口第一句 · 先定调</div>
+  <div class="big">"我们不是赌 AI 能不能赚钱，<br>是把<b>本来就在赚钱的生意</b>——义乌工厂的外贸接单——<br>用 AI 做得更便宜、更快、能复制。"</div>
+</div>
+
+<section>
+  <div class="sec-h"><span class="sec-no">01</span><span class="sec-t">他心里其实只问三件事</span><span class="sec-en">THE 3 QUESTIONS</span></div>
+  <div class="q3">
+    <div class="qcard">
+      <div class="qn">Q1 / 谁付钱</div>
+      <div class="qh">有没有人真掏钱？</div>
+      <div class="qa">三类人现在就缺这个：<b>义乌工厂</b>有货没海外客户、<b>跨境卖家</b>要独立站和询盘跟进、<b>外资采购</b>要验货取证。他们的替代方案是雇一个外贸运营——月薪一万五到两万，还留不住。</div>
+    </div>
+    <div class="qcard">
+      <div class="qn">Q2 / 凭什么</div>
+      <div class="qh">凭什么付给我们？</div>
+      <div class="qa">大厂卖软件工具，我们卖<b>跑通的单</b>：从询盘到回款全链路。更关键——别人只有信息流，我们有<b>信息流 + 实物流</b>：60 多家工厂、验货拼柜、海外仓。这是纯软件公司抄不走的东西。</div>
+    </div>
+    <div class="qcard">
+      <div class="qn">Q3 / 赚多少</div>
+      <div class="qh">能赚多少、多久回本？</div>
+      <div class="qa">起站费一次收、托管费月月收、供应链交易再抽成——<b>三层叠加</b>。而且启动几乎不烧钱：域名 21 块、服务器几十块一个月、系统自建。第一笔收入从第一周就能来。</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-h"><span class="sec-no">02</span><span class="sec-t">他说"赚不到"，逐条这样接</span><span class="sec-en">HANDLE OBJECTIONS</span></div>
+
+  <div class="doubt"><div class="row">
+    <div class="wrong"><span class="tag">他可能说</span>"AI 这么卷，大厂都免费，谁还付费？"</div>
+    <div class="arrow">→</div>
+    <div class="right"><span class="tag">你这样答</span>大厂卖的是<b>工具</b>，卖家缺的是<b>结果</b>——询盘进来有人跟、货有人验、款有人收。我们交付的是整条链路，而且绑定了义乌的实体供应链，这不是一个 App 能替代的。</div>
+  </div></div>
+
+  <div class="doubt"><div class="row">
+    <div class="wrong"><span class="tag">他可能说</span>"没案例、没客户，都是画饼。"</div>
+    <div class="arrow">→</div>
+    <div class="right"><span class="tag">你这样答</span>有真案例：多肽客户独立站<b>当天上线</b>，域名成本 21 元，站真的开进了客户后台、真的能点开验证。不是 PPT——系统现在就能演示给他看，九段状态、报价、验货轨迹都在里面。</div>
+  </div></div>
+
+  <div class="doubt"><div class="row">
+    <div class="wrong"><span class="tag">他可能说</span>"订阅费能有几个钱，天花板太低。"</div>
+    <div class="arrow">→</div>
+    <div class="right"><span class="tag">你这样答</span>订阅只是地基，<b>真正的天花板是交易抽成</b>。一单货值 5 万美元，哪怕只吃 10% 的毛利就是 5000 美元。客户越多、货值越大、复购越多，收入是乘着供货量走的，不是按人头封顶的。</div>
+  </div></div>
+
+  <div class="doubt"><div class="row">
+    <div class="wrong"><span class="tag">他可能说</span>"万一 AI 故事不成立呢？"</div>
+    <div class="arrow">→</div>
+    <div class="right"><span class="tag">你这样答</span>这就是这套结构最好的地方——<b>最坏情况也不亏</b>。达拉然的供应链履约本身就在赚钱，AI 是把它放大，不是全部身家。轻资产、没库存押注、没有大额研发沉没成本，下行空间是被实体托住的。</div>
+  </div></div>
+</section>
+
+<section>
+  <div class="sec-h"><span class="sec-no">03</span><span class="sec-t">钱从三个口子进来</span><span class="sec-en">REVENUE STREAMS</span></div>
+  <div class="money">
+    <div class="layer">
+      <div class="ln">LAYER 01 · 一次性</div>
+      <div class="lh">客户站搭建费</div>
+      <div class="price">¥6,800 <small>起 / 家</small></div>
+      <div class="ld">一句话生成中英双语独立站，当天上线、独立子域名。作为切入客户的低门槛入口，先建立信任。</div>
+    </div>
+    <div class="layer hot">
+      <div class="ln">LAYER 02 · 持续性</div>
+      <div class="lh">AI 托管运营费</div>
+      <div class="price">¥38,000 <small>起 / 月 / 家</small></div>
+      <div class="ld">6 个 AI 子代理 7×24 跑询盘、报价、验货、跟单。这是现金流基石——客户用来替代一个月薪一两万还留不住的运营。</div>
+    </div>
+    <div class="layer">
+      <div class="ln">LAYER 03 · 高天花板</div>
+      <div class="lh">供应链交易分佣</div>
+      <div class="price">按单 <small>吃毛利 6.9–18%</small></div>
+      <div class="ld">客户货从我们的供应链走，验货、拼柜、出运都有我们。货值越大越赚，这一层没有上限。</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-h"><span class="sec-no">04</span><span class="sec-t">算一笔最朴素的账</span><span class="sec-en">THE MATH</span></div>
+  <div class="math">
+    <div class="mathline"><span>先按 10 家托管客户算（一个顾问跑得过来）</span><span class="mval">10 家</span></div>
+    <div class="mathline"><span>托管费 ¥38,000 × 10 <span class="note">= 月经常性收入</span></span><span class="mval">¥38 万 / 月</span></div>
+    <div class="mathline"><span>年化订阅收入 <span class="note">×12</span></span><span class="mval">¥456 万 / 年</span></div>
+    <div class="mathline"><span>叠加交易分佣 <span class="note">一单 $54,000 货值 × 10% 毛利 ≈ $5,400</span></span><span class="mval">上不封顶</span></div>
+    <div class="mathline total"><span>而启动成本：域名 21 元 + 服务器几十元/月 + 自建系统</span><span class="mval">≈ 零</span></div>
+  </div>
+  <p style="font-size:12px;color:var(--dim);margin-top:12px;font-family:var(--mono)">※ 上为基于已验证定价锚的测算，非已实现收入。演示系统里的报价在途 $78,704、已收汇 $54,000 均为真实运行快照，单笔毛利 6.9%–18%。</p>
+</section>
+
+<section>
+  <div class="sec-h"><span class="sec-no">05</span><span class="sec-t">他要是还不信，就给他看这四个</span><span class="sec-en">PROOF</span></div>
+  <div class="evid">
+    <div class="e"><div class="num">01</div><div><div class="et">系统现在就能打开</div><div class="ed">九段状态机、报价引擎、验货轨迹——不是截图，是可点的真系统</div></div></div>
+    <div class="e"><div class="num">02</div><div><div class="et">CASE 001 已验证</div><div class="ed">多肽客户独立站当天上线，域名成本 21 元，改在客户后台真实生效</div></div></div>
+    <div class="e"><div class="num">60+</div><div><div class="et">合作工厂在手</div><div class="ed">12 年供应链、34 个出口国家，可打样、验厂、拼柜</div></div></div>
+    <div class="e"><div class="num">0</div><div><div class="et">启动沉没成本</div><div class="ed">不压库存、不烧研发，最坏情况有实体履约托底</div></div></div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-h"><span class="sec-no">06</span><span class="sec-t">30 秒，照着说就行</span><span class="sec-en">THE PITCH</span></div>
+  <div class="talk">
+    <div class="lbl">ELEVATOR PITCH · 可直接念</div>
+    <span class="say">开口</span>
+    <p>"你先别管 AI。就当我们是帮义乌工厂做外贸接单的——工厂有货、没海外客户，请个运营一年二三十万还留不住。"</p>
+    <span class="say">转折</span>
+    <p>"我们收他一年四十五万，给的是<span class="hl">一个 7×24 不停的团队</span>，从询盘、报价、验货、发货到收汇全包。他算得过来这笔账。"</p>
+    <span class="say">落点</span>
+    <p>"而且这事<span class="hl">已经在发生</span>——第一个客户 21 块钱买域名，当天站就上线了。AI 只是让原本服务 10 个客户的成本，降到能服务 100 个。<span class="hl">这才是值钱的地方。</span>"</p>
+  </div>
+</section>
+
+<div class="close-box">
+  最后一句心法：朋友不是不信你，是不信"看不见的东西"。少讲愿景，多算账、多演示。<b>把系统打开给他点一下，比说一小时都管用。</b>
+</div>
+
+<div class="foot">SELLERPILOT.AI · 让 AI 成为你的王牌运营 · 数据来自真实系统与已验证定价锚</div>
+
+</div>
+</body>
+</html>
