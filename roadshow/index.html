@@ -1,0 +1,108 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CloudSail 云帆出海 OS · 36C 路演 PPT（网页版）</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0c1420;color:#e8eef6;font-family:"Microsoft YaHei","PingFang SC",sans-serif;line-height:1.6}
+.hero{background:linear-gradient(135deg,#0c1626,#15243b);padding:38px 20px 32px;text-align:center;border-bottom:2px solid #e8b451}
+.hero .kick{color:#e8b451;font-size:12px;letter-spacing:3px;font-family:monospace;margin-bottom:12px}
+.hero h1{font-size:30px;color:#fff;font-weight:700} .hero h1 em{color:#e8b451;font-style:normal}
+.hero p{color:#8fa0b8;font-size:14px;margin-top:10px}
+.hero .dl{display:inline-block;margin-top:20px;background:#e8b451;color:#0c1626;padding:10px 26px;border-radius:6px;font-weight:700;text-decoration:none;font-size:14px}
+.wrap{max-width:900px;margin:0 auto;padding:26px 18px 60px}
+.tip{background:#15243b;border:1px solid #2a3d5c;border-radius:8px;padding:14px 18px;font-size:13px;color:#8fa0b8;margin-bottom:26px}
+.tip b{color:#e8b451}
+.slide-card{background:#101e33;border:1px solid #22334f;border-radius:10px;overflow:hidden;margin-bottom:26px}
+.sc-head{display:flex;align-items:center;gap:12px;padding:12px 18px;background:#15243b}
+.sc-num{font-family:monospace;color:#e8b451;font-size:15px;font-weight:700}
+.sc-title{color:#fff;font-size:15px;font-weight:600}
+.slide-card img{width:100%;display:block;cursor:zoom-in}
+.sc-note{display:flex;gap:12px;padding:14px 18px;border-top:1px solid #22334f;background:#0e1a2b}
+.note-tag{flex:none;background:#e8b451;color:#0c1626;font-size:10px;font-weight:700;padding:3px 9px;border-radius:4px;height:max-content}
+.sc-note p{font-size:12.5px;color:#a9b8cc}
+.lightbox{display:none;position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:99;align-items:center;justify-content:center;padding:20px}
+.lightbox.show{display:flex} .lightbox img{max-width:100%;max-height:92vh;border-radius:6px}
+.close{position:fixed;top:18px;right:24px;background:#e8b451;color:#0c1626;border:none;border-radius:6px;padding:8px 16px;font-size:14px;font-weight:700;cursor:pointer}
+.foot{text-align:center;color:#5e718c;font-size:11px;margin-top:40px;font-family:monospace}
+@media(max-width:600px){.hero h1{font-size:23px}.sc-note{flex-direction:column;gap:6px}}
+</style></head><body>
+<div class="hero">
+  <div class="kick">36C · 创新创业项目路演 · 2026.11.27</div>
+  <h1>CloudSail <em>云帆出海 OS</em></h1>
+  <p>黄倩如 Carol · AI 驱动的跨境贸易履约操作系统 · 12 页路演稿（含讲稿）</p>
+  <a class="dl" href="CloudSail_云帆出海OS_36C路演.pptx">↓ 下载可编辑 PPTX</a>
+</div>
+<div class="wrap">
+  <div class="tip"><b>使用说明：</b>下面是完整 12 页幻灯片，每页下方附了<b>演讲提示</b>——路演前照着过一遍即可。点击图片可放大。需要现场演示或交给主办方，用上面的按钮下载 PPTX。</div>
+  
+    <div class="slide-card" id="s1">
+      <div class="sc-head"><span class="sc-num">01</span><span class="sc-title">封面 · 一句话定位</span></div>
+      <img src="slides/page-01.jpg" alt="第1页" loading="lazy">
+      <div class="sc-note"><span class="note-tag">演讲提示</span><p>开场：一句话定位——我们不是做通用AI，而是把跨境贸易这条链路用AI重做一遍，重点解决三个要命问题：利润算不清、履约管不住、资金不安全。</p></div>
+    </div>
+    <div class="slide-card" id="s2">
+      <div class="sc-head"><span class="sc-num">02</span><span class="sc-title">痛点 · 三个高发问题</span></div>
+      <img src="slides/page-02.jpg" alt="第2页" loading="lazy">
+      <div class="sc-note"><span class="note-tag">演讲提示</span><p>痛点要讲得具体：这三个问题是中小跨境商家每天在经历的。用他们熟悉的语言——报价拍脑袋、微信追问货到哪、尾款收不回。</p></div>
+    </div>
+    <div class="slide-card" id="s3">
+      <div class="sc-head"><span class="sc-num">03</span><span class="sc-title">方案 · 全景自动驾驶</span></div>
+      <img src="slides/page-03.jpg" alt="第3页" loading="lazy">
+      <div class="sc-note"><span class="note-tag">演讲提示</span><p>这一页是全景图。三大支柱对应报名简介里的三个关键词：多模态大模型、智能合约，加上我们的核心创新——九段状态机。</p></div>
+    </div>
+    <div class="slide-card" id="s4">
+      <div class="sc-head"><span class="sc-num">04</span><span class="sc-title">核心1 · 利润核算</span></div>
+      <img src="slides/page-04.jpg" alt="第4页" loading="lazy">
+      <div class="sc-note"><span class="note-tag">演讲提示</span><p>这是最硬的技术点：报价不是拍脑袋，是确定性公式。底部四个数字来自系统真实运行快照，不是编的。</p></div>
+    </div>
+    <div class="slide-card" id="s5">
+      <div class="sc-head"><span class="sc-num">05</span><span class="sc-title">核心2 · 九段状态机</span></div>
+      <img src="slides/page-05.jpg" alt="第5页" loading="lazy">
+      <div class="sc-note"><span class="note-tag">演讲提示</span><p>九段状态机是我们的核心创新。强调：每一笔订单真实落库、每步可追溯、异常自动预警。这三个订单都是系统里的真实演示数据。</p></div>
+    </div>
+    <div class="slide-card" id="s6">
+      <div class="sc-head"><span class="sc-num">06</span><span class="sc-title">核心3 · 资金安全</span></div>
+      <img src="slides/page-06.jpg" alt="第6页" loading="lazy">
+      <div class="sc-note"><span class="note-tag">演讲提示</span><p>智能合约和可信任链直接呼应报名简介里的「结合智能合约保障跨国交易资金安全」。这里讲的是资金安全的具体机制。</p></div>
+    </div>
+    <div class="slide-card" id="s7">
+      <div class="sc-head"><span class="sc-num">07</span><span class="sc-title">产品 · 能点开的系统</span></div>
+      <img src="slides/page-07.jpg" alt="第7页" loading="lazy">
+      <div class="sc-note"><span class="note-tag">演讲提示</span><p>这一页要强调「可验证」——所有系统都能现场打开点给大家看，不是概念图。这是和应用层AI公司最大的区别。</p></div>
+    </div>
+    <div class="slide-card" id="s8">
+      <div class="sc-head"><span class="sc-num">08</span><span class="sc-title">模式 · 三层收入</span></div>
+      <img src="slides/page-08.jpg" alt="第8页" loading="lazy">
+      <div class="sc-note"><span class="note-tag">演讲提示</span><p>商业模式分三层。订阅是地基，交易分佣才是天花板。10家客户年化456万是按已验证定价锚测算，不是已实现收入，讲的时候要说清楚。</p></div>
+    </div>
+    <div class="slide-card" id="s9">
+      <div class="sc-head"><span class="sc-num">09</span><span class="sc-title">市场 · 产业带壁垒</span></div>
+      <img src="slides/page-09.jpg" alt="第9页" loading="lazy">
+      <div class="sc-note"><span class="note-tag">演讲提示</span><p>壁垒这一页要讲清楚：我们的护城河不是算法多先进，而是义乌实体供应链+AI的的组合。纯软件公司没有工厂和履约能力，抄不走。</p></div>
+    </div>
+    <div class="slide-card" id="s10">
+      <div class="sc-head"><span class="sc-num">10</span><span class="sc-title">进展 · 已验证闭环</span></div>
+      <img src="slides/page-10.jpg" alt="第10页" loading="lazy">
+      <div class="sc-note"><span class="note-tag">演讲提示</span><p>进展页强调「已经发生」。CASE 001 是真实客户案例，21元域名当天上线，这是最有说服力的一句话。</p></div>
+    </div>
+    <div class="slide-card" id="s11">
+      <div class="sc-head"><span class="sc-num">11</span><span class="sc-title">团队 · 为什么是我</span></div>
+      <img src="slides/page-11.jpg" alt="第11页" loading="lazy">
+      <div class="sc-note"><span class="note-tag">演讲提示</span><p>团队页讲交集：单独懂AI的人很多，单独懂电商的人也很多，同时懂卖家、懂AI、会传播的人很少。这是我能做这件事的原因。</p></div>
+    </div>
+    <div class="slide-card" id="s12">
+      <div class="sc-head"><span class="sc-num">12</span><span class="sc-title">结尾 · 让AI成为王牌运营</span></div>
+      <img src="slides/page-12.jpg" alt="第12页" loading="lazy">
+      <div class="sc-note"><span class="note-tag">演讲提示</span><p>结尾：如果要问融资，就说意向用于产品工程化、标杆客户和供应链，金额估值面议——不要现场硬报一个没想好的数字。收尾用「让AI成为你的王牌运营」这句slogan。</p></div>
+    </div>
+  <div class="foot">CloudSail 云帆出海 OS · 让 AI 成为你的王牌运营</div>
+</div>
+<div class="lightbox" id="lb"><button class="close" onclick="document.getElementById('lb').classList.remove('show')">关闭 ✕</button><img id="lbimg" src=""></div>
+<script>
+document.querySelectorAll('.slide-card img').forEach(img=>img.addEventListener('click',()=>{
+  document.getElementById('lbimg').src=img.src;
+  document.getElementById('lb').classList.add('show');
+}));
+document.getElementById('lb').addEventListener('click',e=>{if(e.target.id==='lb')e.currentTarget.classList.remove('show')});
+</script>
+</body></html>
